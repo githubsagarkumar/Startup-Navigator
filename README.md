@@ -1,6 +1,7 @@
 # Startup Navigator
 
 **Comprehensive AI-powered guide to launching and scaling startups.**
+Live Demo - https://startup-navigator-lime.vercel.app/
 
 Premium SaaS experience for founders — Explore playbooks, RAG-powered AI Search with citations, resources/templates, authenticated dashboard analytics, and a full admin panel for knowledge-base management.
 
